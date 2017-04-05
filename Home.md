@@ -1,6 +1,6 @@
-#Welcome to the hello-world wiki!#
+# Welcome to the hello-world wiki!
 
-##2014 and early 2015##
+## 2014 and early 2015
 
  was a great time for Nehal Chopra, recently named an Institutional Investor Rising Star, the former Tiger Seed's hedge fund Tiger Ratan Capital Management had received a $25 million investment in 2011 from investing legend Julian Robertson himself (subsequently the amount grew to $100 million) and after a series of impressive annual returns, including three straight blockbuster years,
 
